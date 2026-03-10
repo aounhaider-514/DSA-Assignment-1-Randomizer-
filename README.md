@@ -23,3 +23,5 @@ The program asks the user for:
 ## Output
 
 The program creates files like:
+sample_1.txt
+sample_2.txt etc
